@@ -1,0 +1,2 @@
+[thiết kế nhà phố diện tích nhỏ](http://apdesign.vn/thiet-ke-nha-pho-dien-tich-nho-4-x-8-quan-12/) trong hẻm hoặc mặt tiền con đường bị qui hoạch mở rộng các con phố là 1 nhu cầu rất to tại những thành phố to như TP Hồ Chí Minh. Nhiệm vụ thiết kế quan yếu là tính thích dụng trong việc sắp đặt công năng để tiết kiệm tối đa diện tích và tiện dụng nhất trong công đoạn tiêu dùng.
+![thiết kế nhà phố diện tích nhỏ](http://apdesign.vn/wp-content/uploads/2017/03/01-thiet-ke-nha-pho-dien-tich-nho-4-x-8-quan-12.jpg)
